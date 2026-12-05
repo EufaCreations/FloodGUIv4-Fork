@@ -1,2 +1,5 @@
 # FloodGUIv4-Fork
-FloodGUI By TomatoTXT
+FloodGUI By TomatoTXT/Tomato.txt
+
+FE2 Reverse Engineered by Tomato.txt and Others
+
