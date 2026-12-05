@@ -1,11 +1,4 @@
--- TRINITY HACKS BOII
--- Fly, Speed, Jump Boost, ESP, Role ESP, Item ESP, Ceiling Walk, Black Hole, ScriptBlox browser, Click TP, Noclip, Hitbox Expand, Fullbright, Aimbot
--- Client-side (FE compatible). UI: WindUI (needs an executor: uses loadstring + HttpGet).
--- Open/close the menu with Insert or the window's own minimize/open button.
--- Lock On: sticks to the nearest player/NPC in the aim circle. Press Z to release/switch.
---
--- TRACE: prints "[Trinity TRACE] ..." checkpoints to your executor's console (F9) as the
--- script loads, so if it fails, the LAST line printed shows exactly how far it got.
+
 
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
